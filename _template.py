@@ -12,6 +12,7 @@ from mrm.cache import Keycache
 import mrm.cpoint as cpt
 from mrm.crt import all_coprime, coprime, crt
 from mrm.dijkstra import Dictlike, dijkstra
+from mrm.dsu import DisjointSetUnion
 from mrm.graph import bfs_dist, bfs_min_paths, connected_component, prim_mst
 import mrm.image as img
 from mrm.iter import batched, flatten_lists, sliding_window
@@ -21,7 +22,7 @@ import mrm.point as pt
 from mrm.search import fn_binary_search
 from mrm.text import let2num, num2let
 from mrm.tsp import held_karp, held_karp_dist
-from mrm.util import big_pi, Funkydict, md5sum
+from mrm.util import big_pi, fastreverse_deque, Funkydict, md5sum, repeatedly_apply, merge_ranges
 
 def parse(fn):
     with open(fn, 'r', encoding='utf8') as f:
